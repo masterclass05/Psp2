@@ -1,0 +1,1 @@
+Sincronizacion, monitores, semaforos y condiciones de carrera.
